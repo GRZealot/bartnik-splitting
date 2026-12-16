@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "lean": "Lean (version 4.30.0, arm64-apple-darwin24.6.0, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "inputs": {
+    "Ray.lean": "2700257b50e42beb9da2cf09fe61d71e489438ae55aaed40924455b180db1f72",
+    "Mean.lean": "db42bd1f46db5ae5b4af4343e4bec6a00df9ae4ff9351d2053facdef4b48ffe7",
+    "Energy.lean": "a575da736b534d0241aaafa5f46a917cd5006782360fa0a657a73cc7f5c6ace1",
+    "Key.lean": "25fe6be6473353c22055053d36d757e928b2b24c7e85974ff78e32c80d71ef96",
+    "lake-manifest.json": "85f43ceea6dc97dec058a0b7d2f2adca4fad0ccb0aabc44b95beba14f9aa7a39",
+    "lakefile.toml": "c1c70c062af05b83c660ddffc4150c5abc4bdc2a679d7ac7a4e64de8c21d6b41",
+    "lean-toolchain": "54727eec5cba149c18842e6deb5c41b369d66455c93ce135d7d5347c782b2325",
+    "verify.py": "0a6cf5cc0d339bccf12d3b7eee213b112f526824e94736e5151b0e9947e340f6"
+  },
+  "logs": {
+    "version": {
+      "command": "lake env lean --version",
+      "sha256": "9888ff18b575109daacbcb69d41430386e535d04f73ff9df501fe85499cc9754",
+      "exit": 0
+    },
+    "build": {
+      "command": "lake --no-cache build Key",
+      "sha256": "e00b1dc5961c6636a5c35b11823d25b438213b7b66e1a27ff99fbd07939dd1ff",
+      "exit": 0
+    },
+    "Ray": {
+      "command": "lake env lean -DwarningAsError=true Ray.lean",
+      "sha256": "b80851234731cbc8b9bfc3b724b546fdc3d92679ca032d87e61e675a560bf449",
+      "exit": 0
+    },
+    "Mean": {
+      "command": "lake env lean -DwarningAsError=true Mean.lean",
+      "sha256": "c8f3c4836d42a940745ad2c4b93acaf28b6a66f665fa13fb5f41d52d5d189785",
+      "exit": 0
+    },
+    "Energy": {
+      "command": "lake env lean -DwarningAsError=true Energy.lean",
+      "sha256": "77f5398241c75f805ad07648d67cadecf09a375aa640f17d6e7c07731d3f99c5",
+      "exit": 0
+    },
+    "Key": {
+      "command": "lake env lean -DwarningAsError=true Key.lean",
+      "sha256": "498b6f9546822fc8871d8cd8e2ba8139c8e5e8f694126cf6dd949f59c6917e53",
+      "exit": 0
+    },
+    "replay": {
+      "command": "lake env leanchecker --verbose Ray Mean Energy Key",
+      "sha256": "78be2c3a6954e37fbb02857c5c458e5c3b05632969b240d555d32c4fb0df9267",
+      "exit": 0
+    }
+  },
+  "axioms": {
+    "ray_boundary": "propext, Classical.choice, Quot.sound",
+    "all_or_none": "propext, Classical.choice, Quot.sound",
+    "strict_tail": "propext, Classical.choice, Quot.sound",
+    "commute": "propext, Classical.choice, Quot.sound",
+    "pointwise": "propext, Classical.choice, Quot.sound",
+    "annulus": "propext, Classical.choice, Quot.sound",
+    "mass_mono": "propext, Classical.choice, Quot.sound",
+    "vanishing": "propext, Classical.choice, Quot.sound"
+  }
+}

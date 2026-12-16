@@ -1,0 +1,816 @@
+[
+  {
+    "id": "G01",
+    "source": "N192 L6-22",
+    "line": 80,
+    "topic": "Spacetime reduction",
+    "main": [],
+    "supplement": [],
+    "outside": "The Cauchy splitting, minimal past set and final splitting theorem are geometric inputs."
+  },
+  {
+    "id": "G02",
+    "source": "N192 L23-28",
+    "line": 433,
+    "topic": "One-sided distances",
+    "main": [
+      "boundary_deficit"
+    ],
+    "supplement": [],
+    "outside": "Ray selection, finiteness and locally uniform convergence require geometric arguments."
+  },
+  {
+    "id": "G03",
+    "source": "N192 L30-37",
+    "line": 714,
+    "topic": "Early boundary",
+    "main": [],
+    "supplement": [],
+    "outside": "Causal inextendibility alone gives no affine completeness."
+  },
+  {
+    "id": "G04",
+    "source": "N192 L38-45",
+    "line": 890,
+    "topic": "Stability on two slices",
+    "main": [],
+    "supplement": [],
+    "outside": "Construct the variations and principal eigenfunctions separately on each slice."
+  },
+  {
+    "id": "G05",
+    "source": "N192 L46-50",
+    "line": 974,
+    "topic": "Negative eigenvalue",
+    "main": [
+      "Stopped.bound",
+      "Stopped.impossible"
+    ],
+    "supplement": [],
+    "outside": "Supply the BV signs, continuation and a stopped family."
+  },
+  {
+    "id": "G06",
+    "source": "N192 L52-63",
+    "line": 1132,
+    "topic": "Finite supremum",
+    "main": [
+      "finite_excess",
+      "attain"
+    ],
+    "supplement": [],
+    "outside": "Supply the slice transfer, local bound, normalization and escape data."
+  },
+  {
+    "id": "G07",
+    "source": "N192 L65-74",
+    "line": 1177,
+    "topic": "Closed levels and sign cases",
+    "main": [
+      "Tube.shift",
+      "Alternatives.slide",
+      "sequence_contact"
+    ],
+    "supplement": [],
+    "outside": "Construct the tube and verify both sets of analytic hypotheses."
+  },
+  {
+    "id": "G08",
+    "source": "N192 L75-80",
+    "line": 1906,
+    "topic": "Order contradiction and splitting",
+    "main": [
+      "slide_excludes",
+      "maximizing_pair"
+    ],
+    "supplement": [],
+    "outside": "Pass from equalities to a complete timelike line and then to an isometric product."
+  },
+  {
+    "id": "G09",
+    "source": "N178 L10-19",
+    "line": 499,
+    "topic": "Divergence of time separation",
+    "main": [],
+    "supplement": [],
+    "outside": "The earlier endpoint must lie strictly in the chronological past."
+  },
+  {
+    "id": "G10",
+    "source": "N178 L29-41",
+    "line": 499,
+    "topic": "Escaping velocity",
+    "main": [
+      "supported_drop",
+      "escape_contradiction"
+    ],
+    "supplement": [],
+    "outside": "Short supports and compactness of initial velocities are geometric inputs."
+  },
+  {
+    "id": "G11",
+    "source": "N179 L8-21",
+    "line": 714,
+    "topic": "Null branch",
+    "main": [],
+    "supplement": [],
+    "outside": "Establish disjointness in the required chronological direction."
+  },
+  {
+    "id": "G12",
+    "source": "N179 L25-40",
+    "line": 710,
+    "topic": "Contact of the lifts",
+    "main": [],
+    "supplement": [],
+    "outside": "Control the limiting order and continue the local coincidence."
+  },
+  {
+    "id": "G13",
+    "source": "N179 L41-46",
+    "line": 714,
+    "topic": "Early components",
+    "main": [],
+    "supplement": [],
+    "outside": "Use compact slices and local openness of boundary components."
+  },
+  {
+    "id": "G14",
+    "source": "N131 L23-32",
+    "line": 524,
+    "topic": "Causal order on the product",
+    "main": [],
+    "supplement": [],
+    "outside": "Identify the graphs and slopes without assuming order at finite levels."
+  },
+  {
+    "id": "G15",
+    "source": "N131 L33-45",
+    "line": 524,
+    "topic": "Finite cone supports",
+    "main": [
+      "finite_cone_lower",
+      "finite_cone_upper"
+    ],
+    "supplement": [],
+    "outside": "Construct the short and long supports and supply Raychaudhuri's inequality."
+  },
+  {
+    "id": "G16",
+    "source": "N131 L46-57",
+    "line": 592,
+    "topic": "Transverse ellipticity",
+    "main": [],
+    "supplement": [],
+    "outside": "Verify the common direction, screen and sign of the principal part."
+  },
+  {
+    "id": "G17",
+    "source": "N131 L58-72",
+    "line": 592,
+    "topic": "Viscosity passage",
+    "main": [],
+    "supplement": [],
+    "outside": "Justify strict contact limits and errors in the common principal matrix."
+  },
+  {
+    "id": "G18",
+    "source": "N131 L73-78",
+    "line": 592,
+    "topic": "Gradient at contact",
+    "main": [
+      "contact_gradient"
+    ],
+    "supplement": [],
+    "outside": "Justify the positive measure argument and limiting tests."
+  },
+  {
+    "id": "G19",
+    "source": "N131 L79-84",
+    "line": 592,
+    "topic": "Annular comparison",
+    "main": [
+      "strict_annulus"
+    ],
+    "supplement": [],
+    "outside": "Choose the interior ball, control the Pucci operator and obtain regularity."
+  },
+  {
+    "id": "G20",
+    "source": "N131 L85-88",
+    "line": 710,
+    "topic": "Totally geodesic patch",
+    "main": [],
+    "supplement": [],
+    "outside": "Rule out a corner in the correct time direction and continue the identity."
+  },
+  {
+    "id": "G21",
+    "source": "N182 L8-14",
+    "line": 404,
+    "topic": "Use of the ray argument",
+    "main": [],
+    "supplement": [],
+    "outside": "Only the minimal past set case is needed."
+  },
+  {
+    "id": "G22",
+    "source": "N182 L24-29",
+    "line": 425,
+    "topic": "Initial data",
+    "main": [],
+    "supplement": [],
+    "outside": "Distinguish normalization by time from unit proper speed."
+  },
+  {
+    "id": "G23",
+    "source": "N182 L45-52",
+    "line": 433,
+    "topic": "Uniform late estimates",
+    "main": [
+      "uniform_late"
+    ],
+    "supplement": [],
+    "outside": "Exclude null limits and produce the calibrated ray geometrically."
+  },
+  {
+    "id": "G24",
+    "source": "N183 L8-22",
+    "line": 433,
+    "topic": "Relative deficit",
+    "main": [],
+    "supplement": [],
+    "outside": "Minimality rules out a proper terminal indecomposable past subset."
+  },
+  {
+    "id": "G25",
+    "source": "N183 L41-46",
+    "line": 439,
+    "topic": "Lipschitz control",
+    "main": [],
+    "supplement": [],
+    "outside": "Compact initial velocities give supports for a common limiting function."
+  },
+  {
+    "id": "G26",
+    "source": "N183 L47-56",
+    "line": 433,
+    "topic": "Boundary divergence",
+    "main": [
+      "boundary_deficit",
+      "null_prefix"
+    ],
+    "supplement": [
+      "Key.ray_boundary"
+    ],
+    "outside": "Obtain the simultaneous fixed-level limits from compactness."
+  },
+  {
+    "id": "G27",
+    "source": "N170 L6-36",
+    "line": 730,
+    "topic": "Two reductions",
+    "main": [],
+    "supplement": [],
+    "outside": "Construct the spatial and timelike nonlinear operators separately."
+  },
+  {
+    "id": "G28",
+    "source": "N170 L37-50",
+    "line": 785,
+    "topic": "Scalar inverse",
+    "main": [],
+    "supplement": [],
+    "outside": "Supply the zero-data integration and weighted estimates."
+  },
+  {
+    "id": "G29",
+    "source": "N170 L51-56",
+    "line": 785,
+    "topic": "Complementary inverse",
+    "main": [],
+    "supplement": [],
+    "outside": "Construct the invariant density and the restricted inverse."
+  },
+  {
+    "id": "G30",
+    "source": "N170 L57-77",
+    "line": 805,
+    "topic": "Local cutoff",
+    "main": [
+      "window_sum",
+      "window_lip"
+    ],
+    "supplement": [],
+    "outside": "Prove local Sobolev product estimates in the chosen weights."
+  },
+  {
+    "id": "G31",
+    "source": "N170 L78-85",
+    "line": 832,
+    "topic": "Fixed point and tangency",
+    "main": [
+      "Bilateral.contraction",
+      "Bilateral.dependence",
+      "Initial.origin",
+      "Initial.size",
+      "Initial.first"
+    ],
+    "supplement": [],
+    "outside": "Supply the actual inverse, trace estimate and quadratic bounds."
+  },
+  {
+    "id": "G32",
+    "source": "N170 L86-92",
+    "line": 832,
+    "topic": "Higher smoothness",
+    "main": [],
+    "supplement": [],
+    "outside": "Control difference quotients with loss of weight through order six."
+  },
+  {
+    "id": "G33",
+    "source": "N170 L93-94",
+    "line": 768,
+    "topic": "Moving origin",
+    "main": [
+      "Bilateral.reversible",
+      "Bilateral.centre_ode",
+      "Centre.chart"
+    ],
+    "supplement": [],
+    "outside": "Verify smallness on windows and inclusion of constant solutions."
+  },
+  {
+    "id": "G34",
+    "source": "N170 L95-103",
+    "line": 879,
+    "topic": "Squared speed",
+    "main": [
+      "mirror_coefficients",
+      "zero_leaf"
+    ],
+    "supplement": [],
+    "outside": "Supply smooth even extension and the geometric formula on positive leaves."
+  },
+  {
+    "id": "G35",
+    "source": "N171 L19-36",
+    "line": 1020,
+    "topic": "Negative continuation",
+    "main": [
+      "negative_leaf"
+    ],
+    "supplement": [],
+    "outside": "Derive both Lipschitz bounds using the inverse foliation."
+  },
+  {
+    "id": "G36",
+    "source": "N171 L70-85",
+    "line": 926,
+    "topic": "Past denominator",
+    "main": [
+      "past_denominator"
+    ],
+    "supplement": [],
+    "outside": "Establish the distance cone estimates and identify the correct high-distance component."
+  },
+  {
+    "id": "G37",
+    "source": "N171 L86-90",
+    "line": 936,
+    "topic": "Directed BV comparison",
+    "main": [
+      "Travel.affine",
+      "Travel.envelope",
+      "Travel.backward"
+    ],
+    "supplement": [],
+    "outside": "Prove the positive-part integral inequality with its traces."
+  },
+  {
+    "id": "G38",
+    "source": "N185 L32-51",
+    "line": 997,
+    "topic": "Positive eigenvalue",
+    "main": [
+      "cubic_guards"
+    ],
+    "supplement": [],
+    "outside": "Provide the Taylor expansion on a common domain."
+  },
+  {
+    "id": "G39",
+    "source": "N185 L52-65",
+    "line": 974,
+    "topic": "Initial slope",
+    "main": [],
+    "supplement": [],
+    "outside": "Choose a differentiability point and then a long segment in the required order."
+  },
+  {
+    "id": "G40",
+    "source": "N185 L66-80",
+    "line": 1089,
+    "topic": "Forward positivity",
+    "main": [
+      "positive_leaf"
+    ],
+    "supplement": [],
+    "outside": "Justify the stopping times and interior slope bound."
+  },
+  {
+    "id": "G41",
+    "source": "N186 L46-51",
+    "line": 1282,
+    "topic": "Tube graph",
+    "main": [],
+    "supplement": [],
+    "outside": "Compute null normals, orientation and normalization."
+  },
+  {
+    "id": "G42",
+    "source": "N186 L63-75",
+    "line": 1330,
+    "topic": "Weak divergence form",
+    "main": [],
+    "supplement": [],
+    "outside": "Control mollification and the singular Hessian on charts."
+  },
+  {
+    "id": "G43",
+    "source": "N186 L76-83",
+    "line": 1366,
+    "topic": "Linearization",
+    "main": [
+      "CylinderLaw.linearized",
+      "Centre.kernel"
+    ],
+    "supplement": [],
+    "outside": "Identify the geometric operator and adjoint kernel."
+  },
+  {
+    "id": "G44",
+    "source": "N186 L84-94",
+    "line": 1398,
+    "topic": "Positive energy",
+    "main": [
+      "CutForm.commute",
+      "TubeEnergy.coercive"
+    ],
+    "supplement": [],
+    "outside": "Construct the actual density and small perturbation estimates."
+  },
+  {
+    "id": "G45",
+    "source": "N186 L95-99",
+    "line": 1411,
+    "topic": "Positive part",
+    "main": [
+      "Forms.nontrivial",
+      "CutTest.energy",
+      "TubeEnergy.compare",
+      "positive_slide"
+    ],
+    "supplement": [
+      "Key.commute",
+      "Key.pointwise",
+      "Key.annulus",
+      "Key.mass_mono",
+      "Key.vanishing"
+    ],
+    "outside": "Realize the test fields and annular bounds from the same weak equation."
+  },
+  {
+    "id": "G46",
+    "source": "N187 L10-28",
+    "line": 1458,
+    "topic": "Extension across zero",
+    "main": [],
+    "supplement": [],
+    "outside": "Establish the actual cutoff bounds and compatibility with the weak inequalities."
+  },
+  {
+    "id": "G47",
+    "source": "N187 L29-38",
+    "line": 1511,
+    "topic": "Finite cylinders",
+    "main": [
+      "absorb_mass",
+      "riesz_step",
+      "ordered_iteration",
+      "finite_cylinder"
+    ],
+    "supplement": [],
+    "outside": "Justify traces, monotonicity and strong convergence for the PDE."
+  },
+  {
+    "id": "G48",
+    "source": "N187 L39-48",
+    "line": 1509,
+    "topic": "Difference quotients",
+    "main": [],
+    "supplement": [],
+    "outside": "Prove the uniform interior estimates and compactness."
+  },
+  {
+    "id": "G49",
+    "source": "N187 L49-54",
+    "line": 1509,
+    "topic": "Removing the cutoff",
+    "main": [
+      "two_norm_transfer"
+    ],
+    "supplement": [],
+    "outside": "Show the solution lies in the region of agreement and take the limit."
+  },
+  {
+    "id": "G50",
+    "source": "N187 L55-57",
+    "line": 1511,
+    "topic": "Strict separation",
+    "main": [
+      "WeakMean.propagate",
+      "closed_zero_sets",
+      "exhausted_order",
+      "strict_side"
+    ],
+    "supplement": [
+      "Key.all_or_none",
+      "Key.strict_tail"
+    ],
+    "outside": "Derive quantitative Harnack control from the PDE on a connected open tail."
+  },
+  {
+    "id": "G51",
+    "source": "N188 L6-34",
+    "line": 1597,
+    "topic": "Scope of tracking",
+    "main": [],
+    "supplement": [],
+    "outside": "Construct the splitting into kernel and complement and normalize the adjoint eigenfunction."
+  },
+  {
+    "id": "G52",
+    "source": "N188 L35-50",
+    "line": 1593,
+    "topic": "Two weights",
+    "main": [
+      "window_sum",
+      "window_lip"
+    ],
+    "supplement": [],
+    "outside": "Establish the weighted inverse and compatibility of solutions."
+  },
+  {
+    "id": "G53",
+    "source": "N188 L51-60",
+    "line": 1597,
+    "topic": "Compactly supported residual",
+    "main": [
+      "tracking_correction",
+      "corrected_centre",
+      "StripTrace.weighted",
+      "OriginData.increment"
+    ],
+    "supplement": [],
+    "outside": "Check the inverse and residual for the specific cutoff."
+  },
+  {
+    "id": "G54",
+    "source": "N188 L61-67",
+    "line": 1648,
+    "topic": "Quadratic projection bound",
+    "main": [
+      "finite_remainder",
+      "CylinderLaw.error_control",
+      "OriginData.positive",
+      "OriginData.quadratic",
+      "OriginData.build"
+    ],
+    "supplement": [],
+    "outside": "Use Harnack and Schauder to control local jets by the scalar projection."
+  },
+  {
+    "id": "G55",
+    "source": "N188 L68-79",
+    "line": 1650,
+    "topic": "Slow descent",
+    "main": [
+      "slow_tail",
+      "centre_slow",
+      "tracked_descent",
+      "velocity_sq_bound"
+    ],
+    "supplement": [],
+    "outside": "Identify the physical trajectory, even extension and velocity equation."
+  },
+  {
+    "id": "G56",
+    "source": "N189 L8-12",
+    "line": 1706,
+    "topic": "Critical translation",
+    "main": [],
+    "supplement": [],
+    "outside": "Only the one-sided argument is relevant here."
+  },
+  {
+    "id": "G57",
+    "source": "N189 L20-33",
+    "line": 1731,
+    "topic": "Perturbation of the orbit",
+    "main": [
+      "simple_turns",
+      "PhaseBox.positive_branch",
+      "PhaseBox.negative_branch",
+      "Geometry.AtBottom.single"
+    ],
+    "supplement": [],
+    "outside": "Supply the parameter dependence and the common phase domain."
+  },
+  {
+    "id": "G58",
+    "source": "N189 L34-54",
+    "line": 1839,
+    "topic": "Strict barriers",
+    "main": [
+      "mixed_error",
+      "Rates.jet_test",
+      "LocalData.raw_proved"
+    ],
+    "supplement": [],
+    "outside": "Provide the coordinate estimates for the background and the perturbations."
+  },
+  {
+    "id": "G59",
+    "source": "N189 L55-68",
+    "line": 1881,
+    "topic": "Sliding in both directions",
+    "main": [
+      "lower_slide",
+      "upper_slide",
+      "critical_slide"
+    ],
+    "supplement": [],
+    "outside": "Verify how weak solutions and strict tests meet on the cylinder."
+  },
+  {
+    "id": "G60",
+    "source": "N190 L6-28",
+    "line": 1132,
+    "topic": "One-sided normalization",
+    "main": [],
+    "supplement": [],
+    "outside": "Choose the past endpoints and allow the joint upper limit to be minus infinity."
+  },
+  {
+    "id": "G61",
+    "source": "N190 L29-39",
+    "line": 1089,
+    "topic": "Future lower bound",
+    "main": [
+      "positive_leaf"
+    ],
+    "supplement": [],
+    "outside": "Realize the leaves and the stopping conditions."
+  },
+  {
+    "id": "G62",
+    "source": "N190 L40-56",
+    "line": 1099,
+    "topic": "Past upper bound",
+    "main": [
+      "Travel.envelope",
+      "cannot_approach_zero",
+      "past_denominator"
+    ],
+    "supplement": [],
+    "outside": "Check the interval endpoints, one-sided traces and moving threshold."
+  },
+  {
+    "id": "G63",
+    "source": "N190 L57-63",
+    "line": 1117,
+    "topic": "Bounded difference",
+    "main": [
+      "endpoint_gap"
+    ],
+    "supplement": [],
+    "outside": "Use the high-distance decomposition and local slice bounds."
+  },
+  {
+    "id": "G64",
+    "source": "N190 L64-71",
+    "line": 1144,
+    "topic": "Transfer to the whole domain",
+    "main": [
+      "slice_move_transfer",
+      "finite_excess",
+      "compact_all"
+    ],
+    "supplement": [],
+    "outside": "Prove the chronological construction on the compact slice."
+  },
+  {
+    "id": "G65",
+    "source": "N190 L72-84",
+    "line": 1158,
+    "topic": "Interior equality",
+    "main": [
+      "Hyp.recover",
+      "joint_support",
+      "interior_contact",
+      "maximizing_pair",
+      "escape_compact"
+    ],
+    "supplement": [],
+    "outside": "Construct the limits, calibrate the rays and rule out corners."
+  },
+  {
+    "id": "G66",
+    "source": "N191 L6-15",
+    "line": 1177,
+    "topic": "Aim of the escape argument",
+    "main": [],
+    "supplement": [],
+    "outside": "Use a single minimal past set and the same normalization as in Section 4."
+  },
+  {
+    "id": "G67",
+    "source": "N191 L16-31",
+    "line": 1192,
+    "topic": "Transfer to one tube",
+    "main": [
+      "Step.transport"
+    ],
+    "supplement": [],
+    "outside": "Obtain the crossings and choose one component from a finite family."
+  },
+  {
+    "id": "G68",
+    "source": "N191 L32-43",
+    "line": 1201,
+    "topic": "Closed superlevels",
+    "main": [
+      "hyp_closed",
+      "radii_closed",
+      "strict_radii",
+      "gain_of_increment",
+      "inverse_limsup",
+      "past_order",
+      "Tube.tail"
+    ],
+    "supplement": [],
+    "outside": "Identify the geometric depth functions and prove their local regularity."
+  },
+  {
+    "id": "G69",
+    "source": "N191 L44-50",
+    "line": 1307,
+    "topic": "Uniform decay of slopes",
+    "main": [
+      "no_interior_direction",
+      "short_segment_contradiction"
+    ],
+    "supplement": [],
+    "outside": "Supply the cone chart, short segments and convergent directions."
+  },
+  {
+    "id": "G70",
+    "source": "N191 L51-58",
+    "line": 1325,
+    "topic": "Sign of the tests",
+    "main": [
+      "Signs.tests"
+    ],
+    "supplement": [],
+    "outside": "Verify the common operator and the nonnegative principal eigenvalue."
+  },
+  {
+    "id": "G71",
+    "source": "N191 L59-68",
+    "line": 1906,
+    "topic": "Combining the two cases",
+    "main": [
+      "near_of_no_slide",
+      "NearTop.high",
+      "Alternatives.slide",
+      "Tube.shift"
+    ],
+    "supplement": [],
+    "outside": "Supply the energy and critical-branch inputs only where needed."
+  },
+  {
+    "id": "G72",
+    "source": "N191 L69-76",
+    "line": 1906,
+    "topic": "Attainment",
+    "main": [
+      "slide_excludes",
+      "sequence_contact",
+      "attain"
+    ],
+    "supplement": [],
+    "outside": "Realize the abstract data on the spacetime and invoke the splitting theorem."
+  }
+]

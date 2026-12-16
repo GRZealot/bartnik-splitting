@@ -1,0 +1,308 @@
+\begin{thebibliography}{10}
+
+\bibitem{AFP}
+L.~Ambrosio, N.~Fusco, and D.~Pallara.
+\newblock {\em Functions of Bounded Variation and Free Discontinuity Problems}.
+\newblock Oxford Mathematical Monographs. Clarendon Press, Oxford, 2000.
+
+\bibitem{AGH}
+L.~Andersson, G.~J. Galloway, and R.~Howard.
+\newblock The cosmological time function.
+\newblock {\em Classical Quantum Gravity}, 15:309--322, 1998.
+\newblock \arx{gr-qc/9709084}.
+
+\bibitem{AMS05}
+L.~Andersson, M.~Mars, and W.~Simon.
+\newblock Local existence of dynamical and trapping horizons.
+\newblock {\em Phys. Rev. Lett.}, 95:111102, 2005.
+\newblock \arx{gr-qc/0506013}.
+
+\bibitem{AMS}
+L.~Andersson, M.~Mars, and W.~Simon.
+\newblock Stability of marginally outer trapped surfaces and existence of
+  marginally outer trapped tubes.
+\newblock {\em Adv. Theor. Math. Phys.}, 12:853--888, 2008.
+\newblock \arx{0704.2889}.
+
+\bibitem{AMetzger}
+L.~Andersson and J.~Metzger.
+\newblock The area of horizons and the trapped region.
+\newblock {\em Comm. Math. Phys.}, 290:941--972, 2009.
+\newblock \arx{0708.4252}.
+
+\bibitem{Bartnik88Acta}
+R.~Bartnik.
+\newblock Regularity of variational maximal surfaces.
+\newblock {\em Acta Math.}, 161:145--181, 1988.
+
+\bibitem{Bartnik}
+R.~Bartnik.
+\newblock Remarks on cosmological spacetimes and constant mean curvature
+  surfaces.
+\newblock {\em Comm. Math. Phys.}, 117:615--624, 1988.
+\newblock \href{https://doi.org/10.1007/BF01218388}{doi:10.1007/BF01218388}.
+
+\bibitem{BEE}
+J.~K. Beem, P.~E. Ehrlich, and K.~L. Easley.
+\newblock {\em Global {Lorentzian} Geometry}, volume 202 of {\em Monographs and
+  Textbooks in Pure and Applied Mathematics}.
+\newblock Marcel Dekker, New York, second edition, 1996.
+
+\bibitem{BN}
+H.~Berestycki and L.~Nirenberg.
+\newblock On the method of moving planes and the sliding method.
+\newblock {\em Bol. Soc. Brasil. Mat. (N.S.)}, 22:1--37, 1991.
+
+\bibitem{BS}
+A.~N. Bernal and M.~S{\'a}nchez.
+\newblock Smoothness of time functions and the metric splitting of globally
+  hyperbolic spacetimes.
+\newblock {\em Comm. Math. Phys.}, 257:43--50, 2005.
+\newblock \arx{gr-qc/0401112}.
+
+\bibitem{CC}
+L.~A. Caffarelli and X.~Cabr{\'e}.
+\newblock {\em Fully Nonlinear Elliptic Equations}, volume~43 of {\em American
+  Mathematical Society Colloquium Publications}.
+\newblock Amer. Math. Soc., Providence, RI, 1995.
+
+\bibitem{CS}
+P.~Cannarsa and C.~Sinestrari.
+\newblock {\em Semiconcave Functions, {Hamilton}--{Jacobi} Equations, and
+  Optimal Control}, volume~58 of {\em Progress in Nonlinear Differential
+  Equations and Their Applications}.
+\newblock Birkh\"auser, Boston, 2004.
+
+\bibitem{CG}
+J.~Cheeger and D.~Gromoll.
+\newblock The splitting theorem for manifolds of nonnegative {Ricci} curvature.
+\newblock {\em J. Differential Geom.}, 6:119--128, 1971.
+
+\bibitem{CWW}
+R.~M. Chen, S.~Walsh, and M.~H. Wheeler.
+\newblock Center manifolds without a phase space for quasilinear problems in
+  elasticity, biology, and hydrodynamics.
+\newblock {\em Nonlinearity}, 35:1927--1985, 2022.
+\newblock \arx{1907.04370}.
+
+\bibitem{ChruscielGalloway}
+P.~T. Chru{\'s}ciel and G.~J. Galloway.
+\newblock Horizons non-differentiable on a dense set.
+\newblock {\em Comm. Math. Phys.}, 193:449--470, 1998.
+
+\bibitem{CFH}
+I.~P. {Costa e Silva}, J.~L. Flores, and J.~Herrera.
+\newblock Some remarks on conformal symmetries and {Bartnik}'s splitting
+  conjecture.
+\newblock {\em Mediterr. J. Math.}, 17:21, 2020.
+\newblock \arx{1810.03183}.
+
+\bibitem{CIL}
+M.~G. Crandall, H.~Ishii, and P.-L. Lions.
+\newblock User's guide to viscosity solutions of second order partial
+  differential equations.
+\newblock {\em Bull. Amer. Math. Soc. (N.S.)}, 27:1--67, 1992.
+
+\bibitem{EG}
+P.~E. Ehrlich and G.~J. Galloway.
+\newblock Timelike lines.
+\newblock {\em Classical Quantum Gravity}, 7:297--307, 1990.
+
+\bibitem{Eichmair}
+M.~Eichmair.
+\newblock The {Plateau} problem for marginally outer trapped surfaces.
+\newblock {\em J. Differential Geom.}, 83:551--584, 2009.
+
+\bibitem{Eschenburg}
+J.-H. Eschenburg.
+\newblock The splitting theorem for space-times with strong energy condition.
+\newblock {\em J. Differential Geom.}, 27:477--491, 1988.
+
+\bibitem{EG92}
+J.-H. Eschenburg and G.~J. Galloway.
+\newblock Lines in space-times.
+\newblock {\em Comm. Math. Phys.}, 148:209--216, 1992.
+
+\bibitem{EGbook}
+L.~C. Evans and R.~F. Gariepy.
+\newblock {\em Measure Theory and Fine Properties of Functions}.
+\newblock Textbooks in Mathematics. CRC Press, Boca Raton, FL, revised edition,
+  2015.
+
+\bibitem{FHS25}
+J.~L. Flores, J.~Herrera, and D.~A. Solis.
+\newblock Low regularity approach to {Bartnik}'s conjecture.
+\newblock {\em Classical Quantum Gravity}, 42:215020, 2025.
+\newblock \arx{2412.08967}.
+
+\bibitem{Galloway84}
+G.~J. Galloway.
+\newblock Splitting theorems for spatially closed space-times.
+\newblock {\em Comm. Math. Phys.}, 96:423--429, 1984.
+
+\bibitem{Galloway89}
+G.~J. Galloway.
+\newblock The {Lorentzian} splitting theorem without the completeness
+  assumption.
+\newblock {\em J. Differential Geom.}, 29:373--387, 1989.
+
+\bibitem{Galloway}
+G.~J. Galloway.
+\newblock Maximum principles for null hypersurfaces and null splitting
+  theorems.
+\newblock {\em Ann. Henri Poincar\'e}, 1:543--567, 2000.
+\newblock \arx{math/9909158}.
+
+\bibitem{GSurvey}
+G.~J. Galloway.
+\newblock Existence of {CMC} {Cauchy} surfaces and spacetime splitting.
+\newblock {\em Pure Appl. Math. Q.}, 15:667--682, 2019.
+
+\bibitem{GHorta}
+G.~J. Galloway and A.~Horta.
+\newblock Regularity of {Lorentzian} {Busemann} functions.
+\newblock {\em Trans. Amer. Math. Soc.}, 348:2063--2084, 1996.
+
+\bibitem{GLing}
+G.~J. Galloway and E.~Ling.
+\newblock Existence of {CMC} {Cauchy} surfaces from a spacetime curvature
+  condition.
+\newblock {\em Gen. Relativity Gravitation}, 50:108, 2018.
+\newblock \arx{1804.05949}.
+
+\bibitem{GSchoen}
+G.~J. Galloway and R.~Schoen.
+\newblock A generalization of {Hawking}'s black hole topology theorem to higher
+  dimensions.
+\newblock {\em Comm. Math. Phys.}, 266:571--576, 2006.
+
+\bibitem{GV14}
+G.~J. Galloway and C.~Vega.
+\newblock Achronal limits, {Lorentzian} spheres, and splitting.
+\newblock {\em Ann. Henri Poincar\'e}, 15:2241--2279, 2014.
+
+\bibitem{GV}
+G.~J. Galloway and C.~Vega.
+\newblock Hausdorff closed limits and rigidity in {Lorentzian} geometry.
+\newblock {\em Ann. Henri Poincar\'e}, 18:3399--3426, 2017.
+\newblock \arx{1608.06353}.
+
+\bibitem{GW}
+S.~Gao and R.~M. Wald.
+\newblock Theorems on gravitational time delay and related issues.
+\newblock {\em Classical Quantum Gravity}, 17:4999--5008, 2000.
+\newblock \arx{gr-qc/0007021}.
+
+\bibitem{GH}
+L.~Garc{\'i}a-Heveling.
+\newblock Minimal elements of the causal boundary with applications to
+  spacetime splitting.
+\newblock {\em Mediterr. J. Math.}, 22:63, 2025.
+\newblock \arx{2403.07782v4}.
+
+\bibitem{Gerhardt83}
+C.~Gerhardt.
+\newblock {H-surfaces} in {Lorentzian} manifolds.
+\newblock {\em Comm. Math. Phys.}, 89:523--553, 1983.
+
+\bibitem{Geroch70}
+R.~Geroch.
+\newblock Domain of dependence.
+\newblock {\em J. Math. Phys.}, 11:437--449, 1970.
+
+\bibitem{GKP}
+R.~Geroch, E.~H. Kronheimer, and R.~Penrose.
+\newblock Ideal points in space-time.
+\newblock {\em Proc. Roy. Soc. London Ser. A}, 327:545--567, 1972.
+
+\bibitem{GT}
+D.~Gilbarg and N.~S. Trudinger.
+\newblock {\em Elliptic Partial Differential Equations of Second Order}.
+\newblock Springer, Berlin, second edition, 2001.
+\newblock Reprint.
+
+\bibitem{Glaeser}
+G.~Glaeser.
+\newblock Racine carr\'ee d'une fonction diff\'erentiable.
+\newblock {\em Ann. Inst. Fourier (Grenoble)}, 13(2):203--210, 1963.
+
+\bibitem{HE}
+S.~W. Hawking and G.~F.~R. Ellis.
+\newblock {\em The Large Scale Structure of Space-Time}.
+\newblock Cambridge Monographs on Mathematical Physics. Cambridge Univ. Press,
+  Cambridge, 1973.
+
+\bibitem{HP}
+S.~W. Hawking and R.~Penrose.
+\newblock The singularities of gravitational collapse and cosmology.
+\newblock {\em Proc. Roy. Soc. London Ser. A}, 314:529--548, 1970.
+
+\bibitem{Kirchgaessner}
+K.~Kirchg{\"a}ssner.
+\newblock Wave-solutions of reversible systems and applications.
+\newblock {\em J. Differential Equations}, 45:113--127, 1982.
+
+\bibitem{Mielke}
+A.~Mielke.
+\newblock {\em Hamiltonian and Lagrangian Flows on Center Manifolds: with
+  Applications to Elliptic Variational Problems}, volume 1489 of {\em Lecture
+  Notes in Mathematics}.
+\newblock Springer, Berlin, 1991.
+
+\bibitem{MinguzziLRR}
+E.~Minguzzi.
+\newblock {Lorentzian} causality theory.
+\newblock {\em Living Rev. Relativ.}, 22:3, 2019.
+
+\bibitem{Minguzzi}
+E.~Minguzzi.
+\newblock A {Cauchy} {Busemann} function approach to the geometry of
+  cosmological spacetimes with applications to {Bartnik}'s conjecture.
+\newblock \arx{2610.17092v3}, 2026.
+
+\bibitem{MOT}
+E.~Minguzzi, A.~Ohanyan, and K.~Takahashi.
+\newblock Proof of {Bartnik}'s cosmological splitting conjecture.
+\newblock \arx{2612.21104v1}, 2026.
+
+\bibitem{Mueller26}
+O.~M{\"u}ller.
+\newblock {Bartnik}'s splitting conjecture with the null energy condition.
+\newblock {\em Classical Quantum Gravity}, 43:205025, 2026.
+\newblock \arx{2102.02795}.
+
+\bibitem{Newman}
+R.~P. A.~C. Newman.
+\newblock A proof of the splitting conjecture of {S.-T.} {Yau}.
+\newblock {\em J. Differential Geom.}, 31:163--184, 1990.
+
+\bibitem{ONeill}
+B.~O'Neill.
+\newblock {\em Semi-{Riemannian} Geometry With Applications to Relativity},
+  volume 103 of {\em Pure and Applied Mathematics}.
+\newblock Academic Press, New York, 1983.
+
+\bibitem{VI}
+A.~Vanderbauwhede and G.~Iooss.
+\newblock Center manifold theory in infinite dimensions.
+\newblock In {\em Dynamics Reported}, volume~1 of {\em New Series}, pages
+  125--163. Springer, Berlin, 1992.
+
+\bibitem{Volpert}
+A.~I. Vol'pert.
+\newblock The spaces {BV} and quasilinear equations.
+\newblock {\em Mat. Sb. (N.S.)}, 73(115):255--302, 1967.
+
+\bibitem{Wald}
+R.~M. Wald.
+\newblock {\em General Relativity}.
+\newblock Univ. of Chicago Press, Chicago, 1984.
+
+\bibitem{Yau82}
+S.-T. Yau.
+\newblock Problem section.
+\newblock In {\em Seminar on Differential Geometry}, volume 102 of {\em Annals
+  of Mathematics Studies}, pages 669--706. Princeton Univ. Press, Princeton,
+  NJ, 1982.
+
+\end{thebibliography}

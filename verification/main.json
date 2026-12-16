@@ -1,0 +1,1883 @@
+{
+  "status": "passed",
+  "scope": "N192 selected inferences and conditional maximizing equalities, no formal spacetime conclusion",
+  "lean": "Lean (version 4.30.0, arm64-apple-darwin24.6.0, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)",
+  "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "runs": {
+    "version": {
+      "command": "lake env lean --version",
+      "exit": 0
+    },
+    "build": {
+      "command": "lake --no-cache build BartnikCheck",
+      "exit": 0
+    },
+    "axioms": {
+      "command": "lake env lean -DwarningAsError=true Check.lean",
+      "exit": 0
+    },
+    "interfaces": {
+      "command": "lake env lean -DwarningAsError=true Interfaces.lean",
+      "exit": 0
+    },
+    "boundary": {
+      "command": "lake env lean -DwarningAsError=true Boundary.lean",
+      "exit": 0
+    },
+    "dependencies": {
+      "command": "lake env lean -DwarningAsError=true Dependencies.lean",
+      "exit": 0
+    },
+    "replay": {
+      "command": "lake env leanchecker --verbose BartnikCheck",
+      "exit": 0
+    },
+    "fresh": {
+      "command": "lake env leanchecker --fresh --verbose BartnikCheck",
+      "exit": 0
+    }
+  },
+  "modules": [
+    "BartnikCheck",
+    "BartnikCheck.Assembly",
+    "BartnikCheck.Attainment",
+    "BartnikCheck.Barrier",
+    "BartnikCheck.Barriers",
+    "BartnikCheck.Branches",
+    "BartnikCheck.Checks",
+    "BartnikCheck.CompactJet",
+    "BartnikCheck.Contact",
+    "BartnikCheck.Critical",
+    "BartnikCheck.CriticalEnd",
+    "BartnikCheck.Crossing",
+    "BartnikCheck.Cylinder",
+    "BartnikCheck.CylinderLaw",
+    "BartnikCheck.Decay",
+    "BartnikCheck.Descent",
+    "BartnikCheck.Dichotomy",
+    "BartnikCheck.DistanceLine",
+    "BartnikCheck.Envelope",
+    "BartnikCheck.Escape",
+    "BartnikCheck.Exclusion",
+    "BartnikCheck.Excursions",
+    "BartnikCheck.Fibre",
+    "BartnikCheck.FinalReduction",
+    "BartnikCheck.FirstExit",
+    "BartnikCheck.Flight",
+    "BartnikCheck.Focusing",
+    "BartnikCheck.FromCylinder",
+    "BartnikCheck.FromLocal",
+    "BartnikCheck.FromRegular",
+    "BartnikCheck.Geometry",
+    "BartnikCheck.Germ",
+    "BartnikCheck.Growth",
+    "BartnikCheck.Initial",
+    "BartnikCheck.Inverse",
+    "BartnikCheck.Iteration",
+    "BartnikCheck.JetPaths",
+    "BartnikCheck.Kernel",
+    "BartnikCheck.Leaf",
+    "BartnikCheck.Lift",
+    "BartnikCheck.Limits",
+    "BartnikCheck.Local",
+    "BartnikCheck.LocalJet",
+    "BartnikCheck.Mode",
+    "BartnikCheck.Moment",
+    "BartnikCheck.Motion",
+    "BartnikCheck.NullBoundary",
+    "BartnikCheck.OpenMass",
+    "BartnikCheck.Operator",
+    "BartnikCheck.Orbit",
+    "BartnikCheck.PhaseBox",
+    "BartnikCheck.Positive",
+    "BartnikCheck.Projected",
+    "BartnikCheck.Radius",
+    "BartnikCheck.Raw",
+    "BartnikCheck.Realization",
+    "BartnikCheck.Reduction",
+    "BartnikCheck.Regular",
+    "BartnikCheck.Remainder",
+    "BartnikCheck.Return",
+    "BartnikCheck.ScalarFlow",
+    "BartnikCheck.Sections",
+    "BartnikCheck.Sequence",
+    "BartnikCheck.Single",
+    "BartnikCheck.Slide",
+    "BartnikCheck.Slope",
+    "BartnikCheck.Spectrum",
+    "BartnikCheck.StripEstimates",
+    "BartnikCheck.Synthesis",
+    "BartnikCheck.Trace",
+    "BartnikCheck.TrackingMap",
+    "BartnikCheck.Travel",
+    "BartnikCheck.TruePhase",
+    "BartnikCheck.Turning",
+    "BartnikCheck.UniformSlide",
+    "BartnikCheck.Velocity",
+    "BartnikCheck.Weighted",
+    "BartnikCheck.Windows"
+  ],
+  "axioms": {
+    "assemble": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "build_shooting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "slice_move_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "attain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "joint_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "first_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pass_slide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "finite_slides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "past_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "box_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "make_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "make_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseBox.positive_branch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseBox.negative_branch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compact_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compact_all": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "move_level": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "order_alone_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "near_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "uniform_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pull_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "pull_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "interior_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "gain_of_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "force_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "uniform_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lower_strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "upper_strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "realize_strips": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "slide_from_shooting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "critical_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "past_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Step.transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Tube.tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Tube.shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "absorb_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "finite_cylinder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "two_norm_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.even_kills": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.split_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.smooth_phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.normalize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.linearized": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.equation_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "slow_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "projected_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "bounded_slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_infinite_descent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "near_of_no_slide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NearTop.high": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Alternatives.slide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hyp.recover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "maximizing_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hyp_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hyp_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hyp_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compact_capture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "slice_capture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "slice_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "finite_excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "escape_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "hyp_sub_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "supported_drop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "escape_contradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "uniform_late": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exclude_critical_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "separated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "escape_plus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "escape_minus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "root_penalty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fibre.sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fibre.scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fibre.diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fibre.square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Fibre.line_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reduce_proved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exclusion_from_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "descend_to": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "launch_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "flight_ode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "flight_cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "flight_flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Base.anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compare_plus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "compare_minus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "finite_cone_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "finite_cone_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Signs.tests": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderData.regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exclusion_from_cylinder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reduce_from_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exclusion_from_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reduce_from_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exclusion_from_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Geometry.AtBottom.delta_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Geometry.AtBottom.bump_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Geometry.AtBottom.local_fits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.agree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.translate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.local_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.on_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.chart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scaled_dist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Stability.scaled_rhs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Stability.growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Stability.kick": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Initial.origin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Initial.size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Initial.first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "inverse_limsup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "riesz_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordered_iteration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "strict_side": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "tracking_correction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unit_mvt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "rectangle_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "corners": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.amp_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.bump_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.build_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.axisPath_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.vector_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.along_flat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.jet_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.solves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mirror_coefficients": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zero_leaf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_leaf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "past_denominator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lift_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.cap_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.line_dist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.line_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "path_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "tracked_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exhausted_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "touch_of_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.linear_bump": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.unsigned_patch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rates.jet_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mode_jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mode_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OriginData.increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OriginData.positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OriginData.quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OriginData.build": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "along_twice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "prolong_smooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lift_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.smooth_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.at_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "contact_gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "strict_annulus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "null_prefix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "boundary_deficit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "no_interior_direction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "short_segment_contradiction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WeakMean.propagate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "closed_zero_sets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Forms.nontrivial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CutTest.energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Equation.add_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Equation.line_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Equation.first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Equation.along_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Equation.second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Equation.space_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "slow_of_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exp_dominated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "centre_slow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "eventual_descent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "speed_slow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseBox.var_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseBox.shape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseBox.forward_graph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseBox.overshoot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseBox.ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CutForm.commute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TubeEnergy.coercive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TubeEnergy.compare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "positive_slide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Background.residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "shrink_zone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.force_lip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.make_patch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "zone_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LocalData.kernel_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LocalData.projected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LocalData.actual_jet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "LocalData.raw_proved": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.lower_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.small_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.build_geometry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "actual_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reduce_from_estimates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RegularData.local_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "finite_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CylinderLaw.error_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "return_arc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.increasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.xderiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.shot_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.shot_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.shot_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.shot_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.range_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.flat_phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.reg.rep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.result": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.localize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.slice_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.Represents.second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Sections.data_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sequence_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Geometry.AtBottom.separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Geometry.AtBottom.single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "radii_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "radii_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "strict_radii": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "slide_excludes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.point_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.axis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Centre.slope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Stopped.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Stopped.impossible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cubic_guards": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "endpoint_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "end_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "negative_end": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "positive_return": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mixed_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "bands_of_growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "uniform_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "tracked_descent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "critical_slide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StripTrace.unit_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StripTrace.weighted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "StripTrace.value_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "perturbed_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "build_tracked": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Travel.affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Travel.envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Travel.backward": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cannot_approach_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "positive_leaf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.jac_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.jac_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ScalarFlow.flat_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "tilted_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "simple_turns": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "residual_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "band_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lower_slide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "upper_slide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "velocity_sq_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.contraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.core_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.identify": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.dependence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.shifted_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.centre_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.reversible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.reflect_turn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bilateral.centre_ode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "corrected_centre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "bilateral_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "forward_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "weight_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "window_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "nested_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "window_lip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "maximizing_dependencies_including_root": [
+    "Alternatives.slide",
+    "Background.residual",
+    "Base.anti",
+    "Bilateral.centre_group",
+    "Bilateral.centre_ode",
+    "Bilateral.contraction",
+    "Bilateral.core_spec",
+    "Bilateral.dependence",
+    "Bilateral.identify",
+    "Bilateral.reflect_turn",
+    "Bilateral.reversible",
+    "Bilateral.shifted_core",
+    "Centre.along_flat",
+    "Centre.at_zero",
+    "Centre.axis",
+    "Centre.axisPath_deriv",
+    "Centre.build_geometry",
+    "Centre.chart",
+    "Centre.force_lip",
+    "Centre.jet_deriv",
+    "Centre.kernel",
+    "Centre.lower_mode",
+    "Centre.make_patch",
+    "Centre.point_deriv",
+    "Centre.remainder",
+    "Centre.slope",
+    "Centre.small_radius",
+    "Centre.smooth_near",
+    "Centre.solves",
+    "Centre.vector_flat",
+    "CutForm.commute",
+    "CutTest.energy",
+    "CylinderData.regular",
+    "CylinderLaw.agree",
+    "CylinderLaw.equation_exists",
+    "CylinderLaw.error_control",
+    "CylinderLaw.even_kills",
+    "CylinderLaw.linearized",
+    "CylinderLaw.local_eq",
+    "CylinderLaw.normalize",
+    "CylinderLaw.on_solution",
+    "CylinderLaw.smooth_phi",
+    "CylinderLaw.split_linear",
+    "CylinderLaw.translate",
+    "CylinderLaw.transport",
+    "CylinderLaw.uniform",
+    "Equation.add_line",
+    "Equation.along_second",
+    "Equation.first",
+    "Equation.line_deriv",
+    "Equation.second",
+    "Equation.space_eq",
+    "Fibre.diff",
+    "Fibre.line_fits",
+    "Fibre.scale",
+    "Fibre.square",
+    "Fibre.sum",
+    "Geometry.AtBottom.bump_fits",
+    "Geometry.AtBottom.delta_pos",
+    "Geometry.AtBottom.local_fits",
+    "Geometry.AtBottom.separation",
+    "Geometry.AtBottom.single",
+    "Hyp.recover",
+    "Initial.first",
+    "Initial.origin",
+    "Initial.size",
+    "LocalData.actual_jet",
+    "LocalData.kernel_bound",
+    "LocalData.projected",
+    "LocalData.raw_proved",
+    "NearTop.high",
+    "OriginData.build",
+    "OriginData.increment",
+    "OriginData.positive",
+    "OriginData.quadratic",
+    "PhaseBox.ceiling",
+    "PhaseBox.forward_graph",
+    "PhaseBox.negative_branch",
+    "PhaseBox.overshoot",
+    "PhaseBox.positive_branch",
+    "PhaseBox.shape",
+    "PhaseBox.var_bound",
+    "Rates.amp_pos",
+    "Rates.build_box",
+    "Rates.bump_range",
+    "Rates.cap_pos",
+    "Rates.jet_test",
+    "Rates.line_dist",
+    "Rates.line_joint",
+    "Rates.linear_bump",
+    "Rates.margin",
+    "Rates.unsigned_patch",
+    "RegularData.local_data",
+    "ScalarFlow.flat_near",
+    "ScalarFlow.flat_phase",
+    "ScalarFlow.gap",
+    "ScalarFlow.increasing",
+    "ScalarFlow.invariant",
+    "ScalarFlow.jac_id",
+    "ScalarFlow.jac_near",
+    "ScalarFlow.range_positive",
+    "ScalarFlow.shot_pos",
+    "ScalarFlow.shot_root",
+    "ScalarFlow.shot_sign",
+    "ScalarFlow.shot_zero",
+    "ScalarFlow.xderiv",
+    "Sections.Represents.add",
+    "Sections.Represents.localize",
+    "Sections.Represents.result",
+    "Sections.Represents.second",
+    "Sections.Represents.slice_eq",
+    "Sections.Represents.slope",
+    "Sections.Represents.smul",
+    "Sections.Represents.sub",
+    "Sections.Represents.translate",
+    "Sections.Represents.unique",
+    "Sections.data_zero",
+    "Sections.reg.rep",
+    "Signs.tests",
+    "Stability.growth",
+    "Stability.kick",
+    "Stability.scaled_rhs",
+    "Step.transport",
+    "StripTrace.unit_bound",
+    "StripTrace.value_bound",
+    "StripTrace.weighted",
+    "Tube.shift",
+    "Tube.tail",
+    "TubeEnergy.coercive",
+    "TubeEnergy.compare",
+    "WeakMean.propagate",
+    "actual_error",
+    "along_twice",
+    "assemble",
+    "attain",
+    "band_limit",
+    "bands_of_growth",
+    "bilateral_ratio",
+    "bounded_slope",
+    "box_residual",
+    "build_shooting",
+    "build_tracked",
+    "centre_slow",
+    "closed_zero_sets",
+    "compact_capture",
+    "compare_minus",
+    "compare_plus",
+    "corners",
+    "corrected_centre",
+    "critical_exclusion",
+    "critical_slide",
+    "descend_to",
+    "end_decay",
+    "escape_compact",
+    "escape_minus",
+    "escape_plus",
+    "eventual_descent",
+    "exclude_critical_tail",
+    "exclusion_from_cylinder",
+    "exclusion_from_regular",
+    "exhausted_order",
+    "exp_dominated",
+    "finite_excess",
+    "finite_remainder",
+    "first_contact",
+    "flight_cont",
+    "flight_flip",
+    "flight_ode",
+    "forward_ratio",
+    "hyp_closed",
+    "hyp_limit",
+    "hyp_lower",
+    "hyp_sub_iff",
+    "interior_contact",
+    "joint_support",
+    "launch_value",
+    "lift_exact",
+    "lift_values",
+    "lower_slide",
+    "lower_strip",
+    "make_lower",
+    "make_upper",
+    "maximizing_pair",
+    "mixed_error",
+    "mode_jet",
+    "mode_norm",
+    "near_norm",
+    "near_of_no_slide",
+    "negative_end",
+    "no_infinite_descent",
+    "past_order",
+    "path_box",
+    "perturbed_limit",
+    "positive_return",
+    "positive_slide",
+    "projected_lower",
+    "prolong_smooth",
+    "pull_diff",
+    "pull_second",
+    "radii_bdd",
+    "radii_closed",
+    "realize_strips",
+    "rectangle_bound",
+    "reduce_from_estimates",
+    "reduce_from_local",
+    "reduce_from_regular",
+    "reduce_proved",
+    "residual_sign",
+    "return_arc",
+    "root_penalty",
+    "scaled_dist",
+    "separated",
+    "sequence_contact",
+    "shrink_zone",
+    "simple_turns",
+    "slice_capture",
+    "slice_control",
+    "slice_move_transfer",
+    "slide_excludes",
+    "slide_from_shooting",
+    "slow_of_bounds",
+    "slow_tail",
+    "speed_slow",
+    "strict_radii",
+    "strict_side",
+    "tilted_min",
+    "touch_of_local",
+    "tracked_descent",
+    "tracked_limits",
+    "tracking_correction",
+    "uniform_gap",
+    "uniform_second",
+    "uniform_tail",
+    "unit_mvt",
+    "upper_slide",
+    "upper_strip",
+    "velocity_sq_bound",
+    "weight_shift",
+    "window_lip",
+    "window_sum",
+    "zone_near"
+  ],
+  "sha256": {
+    "BartnikCheck/Assembly.lean": "8ae5d14ea18344d7e304cc4a8b7da1d9a1141e6892bd784f265efd9523bfac40",
+    "BartnikCheck/Attainment.lean": "09de2ad3de172d2cf3dc22dc0551ee6879939919ac21958f85e376393fb59486",
+    "BartnikCheck/Barrier.lean": "03d2d3dd54aa5a409ebf2bc829170a374344e16743e9ac2966798960f7095ad9",
+    "BartnikCheck/Barriers.lean": "da8db471a082fa273c04f547ba4896e63a28a1e234866f628bc96f9179f86f63",
+    "BartnikCheck/Branches.lean": "a220be301ee6f64793b7d3d1a0a2d26c126fd15723c2a0d6f1ee89016484c872",
+    "BartnikCheck/Checks.lean": "7d929addfca64b9f376fbc348eb02c9bd95a797fc2f21e846e49c7466d5ef785",
+    "BartnikCheck/CompactJet.lean": "9fc69393b4163a615f1588f0ad65770261a1c6045b27e59a993dd88f4200175c",
+    "BartnikCheck/Contact.lean": "b500ab2243bf19ba0d645ecf54212361c3f7c91650aa5cc54f7df11d9572a4b9",
+    "BartnikCheck/Critical.lean": "0bd54fc849508044bb66037b490d4a237aa9b8713655594df6920c0bd465d079",
+    "BartnikCheck/CriticalEnd.lean": "77165400a117ea8e53353e0c6ab6638e34e919b11046aeeb60a9dc81e8e244ed",
+    "BartnikCheck/Crossing.lean": "d2bc972f80bca2a363fa87b163a6b68ec36ccb9bb8b12d2eff65315f883ef7b6",
+    "BartnikCheck/Cylinder.lean": "4c572d3e9c9734874a3e95a94b7e801a0689a6b59b7fd56d1449224eb19a567c",
+    "BartnikCheck/CylinderLaw.lean": "98b20496b37e4e896eadf189c0940b36ce9cc3bb90319bdc68e76c6d32c96cf6",
+    "BartnikCheck/Decay.lean": "3612e2f82b3b3dad3e51b4cc0822ce68c79f6225e5e03c8417de2e2accb248e2",
+    "BartnikCheck/Descent.lean": "dcd3a5be7af52f58488746fcce26f7ef94c6c16ca8869547620ca6eaed1d49cc",
+    "BartnikCheck/Dichotomy.lean": "0a2a70b39e49db8d7fd9e1f89e6d07d61a2861b1ec5f83eafa842853938269f5",
+    "BartnikCheck/DistanceLine.lean": "186bdfd4a58a43f884e9a9c6b3f1cc65329ca0371889e8471c25d5b48538decc",
+    "BartnikCheck/Envelope.lean": "a758dc33695f9706d56ab8ce5889556fcac9eba94fb39d519a5e2d93d7f10056",
+    "BartnikCheck/Escape.lean": "55905ec6df1a8a2e8d1579a4f7a40d38815d038254f7fede2e4e00e2959d3865",
+    "BartnikCheck/Exclusion.lean": "a2684588e2f374f8f6a6b4656144f69a0f422e751abf31dd69025cd8accbb914",
+    "BartnikCheck/Excursions.lean": "bf0e3afce4fde42d5cd00e81fb82f914988408c983b71898bf60b45323775923",
+    "BartnikCheck/Fibre.lean": "6bd818f2c4d791b43a520e9e81f6f7ad97c925946352d2b186c143b6228ebd55",
+    "BartnikCheck/FinalReduction.lean": "4c77be8b38db66d5c5fed47e30799df0fd13255d2a19061d3c1ebd35d30d8fdc",
+    "BartnikCheck/FirstExit.lean": "c95a25a72349fd56bbadfcb021c1970f4ffb71d4c5db02b55127f0e01f74d476",
+    "BartnikCheck/Flight.lean": "d055f07c5df76cca8c8f8d56bb46c32b180e281dc199a57758f8188f6b8f3135",
+    "BartnikCheck/Focusing.lean": "3d95c38824f9d8c7299ac373bf21a7f790fa52b405b9bb9c1a390a46bf8bb930",
+    "BartnikCheck/FromCylinder.lean": "984a626f6f90897d59c69fb91cc1e81da6daf4535649559fca4a7d607ffefff9",
+    "BartnikCheck/FromLocal.lean": "3776847f60fccb7c047635397f0904cb45676cebb8757efdc9581ed8317853f7",
+    "BartnikCheck/FromRegular.lean": "526ab933baec7d2ff2401363f0cd49aed5a6a4be9ec8a014deb1f7ba748beaea",
+    "BartnikCheck/Geometry.lean": "51df2818bafbf5d0603b55e23283a6826c2010836bf52c4f690e05176729bebd",
+    "BartnikCheck/Germ.lean": "72477b0295a6e01d71ff414ca0415c526de66efe8fb64ae48251ee26e8d89b9a",
+    "BartnikCheck/Growth.lean": "e3f53ea3fb5260218058c5d2dda9b4fa488f24ccb66bd3138688c7ca5f47f6ea",
+    "BartnikCheck/Initial.lean": "fb188ea609b6a3c4631a2ba111a172822e6702dc1807f359ff8974f767defece",
+    "BartnikCheck/Inverse.lean": "683ce61edcbec97a39236c96751699dcb9437db50e551dcbf7ee1a50a243f34b",
+    "BartnikCheck/Iteration.lean": "7d83bdbe97a94c02f41978aa9f631052813b6ae07c543cab17f73d1be8149b9a",
+    "BartnikCheck/JetPaths.lean": "a9d3bd76442704966f451d2a4857d48dd80355f93d80822871bae8df1c5a5679",
+    "BartnikCheck/Kernel.lean": "00f288af19aeac5810e56225e3014ba45557593d3807b857c2ec4bcbf60df73a",
+    "BartnikCheck/Leaf.lean": "3c8f61d6fdccc6a589d1ba9b33204f2bd3cdbe631b34acd3833cd1c275f80166",
+    "BartnikCheck/Lift.lean": "328a0074717b0ab46b5294ed68beb078e07c5a86a339fc632ed324a855b12d79",
+    "BartnikCheck/Limits.lean": "ef2db7e21f229a88fce25e49d63f7ab83bd3648c84d8d691bf38d62934523702",
+    "BartnikCheck/Local.lean": "74657126cdc173ede026d141b8a47001192cd5aab95679f08024af565435e383",
+    "BartnikCheck/LocalJet.lean": "69646e2b1890e6fac498f8c43c5a6aeeb894da492efc9c15cee98a1aef3f768e",
+    "BartnikCheck/Mode.lean": "fdcfbc8f16342e67a66a6329aed78786c167b07d950e944eea81d70a220ea6b7",
+    "BartnikCheck/Moment.lean": "f70d353d58512e54a94ee36fc10026603160b6d87520179f25fcf6972b443bda",
+    "BartnikCheck/Motion.lean": "158eccfe4b1ae957c22af0d508a675bb13621d5bd60d084c7a95ea8cc1326ab7",
+    "BartnikCheck/NullBoundary.lean": "5d324b5747eab7e42323197e39097bae91493d94a14d8801a750b412c885fa35",
+    "BartnikCheck/OpenMass.lean": "53080ac82d83ccb9afc0febef429f4ccbb628885eea993a700a8ac5e024ebefc",
+    "BartnikCheck/Operator.lean": "3325256316ce3902c243ac9a0d8490f0c6d07f64269d6a3478654069c2b0fc5a",
+    "BartnikCheck/Orbit.lean": "92e3f088eddd1c823a1183bb01a781c84f9d43873a761d3db6e1f7880b05cdd3",
+    "BartnikCheck/PhaseBox.lean": "32f003db6b58f8e0e679a16138fbc6e401a73f987afaf8ba8022a897e9b55149",
+    "BartnikCheck/Positive.lean": "0f7db8028aea4118cce51b369deecc108399b764e4cc9a8fd57579d4a1a0f29e",
+    "BartnikCheck/Projected.lean": "3ef29835efc09d2926956bd3eefc47b31e39db2fb6e09dccd4c29290571518db",
+    "BartnikCheck/Radius.lean": "95367f134e9b1b937082a345f7687d755fcf1d686766ada83dc16c55e7901d3d",
+    "BartnikCheck/Raw.lean": "f51347331c861853feffa04c7601daa8cbd433d949e981037085a844a2e8a87c",
+    "BartnikCheck/Realization.lean": "aec0de6b1086c3e05c5e77f83a32a04b29691ed92b081e0bef7fe9d379792b8c",
+    "BartnikCheck/Reduction.lean": "bdb61d56b743f7a132d10f5efbe5b72151bbf76ec1bc52593284303336e9b50e",
+    "BartnikCheck/Regular.lean": "4998a9e3f36b62828ef4d38f39b36be28c5553c873ee567b25b12f038317dbce",
+    "BartnikCheck/Remainder.lean": "8cd3afc6e260404c1f05d88d8d6d8fc9933d49d788b8d881445a921404c2bf6c",
+    "BartnikCheck/Return.lean": "e759d89173dca7dc3e76073f00ae6ac5ba1f5a85394fd93e980de212d8e9dd69",
+    "BartnikCheck/ScalarFlow.lean": "3d06923e58899bdd740e10a9df599f20d84b83e7e904233ab9c9a559413e7128",
+    "BartnikCheck/Sections.lean": "0ddc5259467531e299327ba0433e0dc8b952c679748e3bb4e64b1f1f58c71bc0",
+    "BartnikCheck/Sequence.lean": "b697961c5cda8cd90e565287d0e8bed6827db0f72e507391d8ecefd075217fc2",
+    "BartnikCheck/Single.lean": "0884fea3b82ae7519bb1dea70f4ed9c0ca9920e27a8cf2a87a721e561f7b3fe7",
+    "BartnikCheck/Slide.lean": "718b6a46b1caf070ea1cdd1dcc71941b65ee4961cbce671c9ee8fe29f95f2708",
+    "BartnikCheck/Slope.lean": "de36e4c3ee4751aa40e8a5d1c444fb8870f390a98dc07ebca0dce1f72cab56e6",
+    "BartnikCheck/Spectrum.lean": "bed4ab68f49c8b786c0e077bb1062335cba24363a7e48c22148aa629c2909dfb",
+    "BartnikCheck/StripEstimates.lean": "eb02b142c7d25d29a5d4d4312104c4ab5d9468eac34ded3c3ceda91146894d07",
+    "BartnikCheck/Synthesis.lean": "588bc7d55b4c14c8cfd3864a94e77d740c0c4ef5fa4329a2bc4801ee73c1bc94",
+    "BartnikCheck/Trace.lean": "711b3a742797b01889ee0c603234cd7ebb327bb0f8fc613f21f101b4b4c4a98f",
+    "BartnikCheck/TrackingMap.lean": "7eff7448f94a14fba4161e4c82d7926a3963f0554c06cafdfd4654bc1d04ccfa",
+    "BartnikCheck/Travel.lean": "ff6fa87e5b0b2cdb76731afc3f3f1cc66e202f4d631485d0d52ad3493cb38ea2",
+    "BartnikCheck/TruePhase.lean": "980b31aa7c9535cef1eab673da5f36543718162796fbaaedebb139cf77410778",
+    "BartnikCheck/Turning.lean": "529ed6999713166a0522e786e0f572dfdd4e7b86db5ad26907f1904ef049ca9d",
+    "BartnikCheck/UniformSlide.lean": "6cf8c105eafaf8b228a1ad6225e72e05c7513ac9636008287c8ae161a9e3ec12",
+    "BartnikCheck/Velocity.lean": "3a2b28e4bb6eda89a4eba13adf3f9e83298b223be052838a52cc0fe8c1f258fb",
+    "BartnikCheck/Weighted.lean": "87f9e22e72de0ac470ea6c13d0e66397185874c808f6d48190084557464ac1fe",
+    "BartnikCheck/Windows.lean": "359db1a74a3cf1b7276745dcce6f0407ecb00d3f71f527680eb041f6446e4339",
+    "BartnikCheck.lean": "a0d238acdaa124debcdaee77761dff7880c96c6031de747d8fe6bf85711e9359",
+    "Check.lean": "0a28a5f0c211a9554d06e87a5624a159656252bddd41044a0ce28e4993ac165b",
+    "lean-toolchain": "54727eec5cba149c18842e6deb5c41b369d66455c93ce135d7d5347c782b2325",
+    "lakefile.toml": "d67dfc1a895333e0f95f279df757a33e52161f9b28b8fbcdc62883db0c04eb14",
+    "lake-manifest.json": "d5d0a212eef7f8ab883e79db4b44e04c190451e74a3a0108be6c9e98ee95fbdc",
+    "Dependencies.lean": "16e36ff386287703601bef05c69a7c9211d0a5f8e04779de182649c3e93d9dc1",
+    "Interfaces.lean": "d4ff92a561e5abc00e71a28394977d997cedf99d2a07730a597caba9c926464e",
+    "Boundary.lean": "a99a4d236dc668bc69cb9bf5e071d256f158af4462aafbee0673adcf40bfa2a7",
+    "verify.py": "a2deef99ffaa922324a3d79e0cc8bd061bf298e9b755a2c9e8fb41c35d4bc691"
+  },
+  "log_sha256": {
+    "version": "9888ff18b575109daacbcb69d41430386e535d04f73ff9df501fe85499cc9754",
+    "build": "7cb3099091838a2b4140943a676e17516ad39dc19884ae8052b2e413a7f8defc",
+    "axioms": "af54a8731f79cc7eaa1fa357d870ecd1f6dfd27629b763452b683f81162be6ca",
+    "interfaces": "889f3a1926acf008b62c667be0c106e30289b20a8df72b1d04f5216d3c039c9e",
+    "boundary": "1ef3695a86bdcaeb926182aed752621c330c808697cd5deb5e92cb719fed101b",
+    "dependencies": "39488cfb4d15970c2d0930f2ac3443173d380f77a65ed0da25d4d1bfd93a14b3",
+    "replay": "df4bac2a2d936c18d07baaf9c3c7839d2be0ce9de53bc140116ef77f9e02edf0",
+    "fresh": "b76bbd3f907cf0e1e59fccb492245db1e5a5e494afade303655a7144a411eca8"
+  }
+}
