@@ -31,4 +31,4 @@ Output goes to build/paper/. The script checks that the auxiliary files stabiliz
 
 ## Authorship and scope of distribution
 
-See “Author contributions and use of AI” on page 53 for the division of work, including autonomous mathematical exploration, selective Lean formalization, review and drafting. Please cite the manuscript by its title and authors. No repository URL, publication identifier or priority claim is assumed. No separate redistribution license is specified for this snapshot.
+See “Author contributions and use of AI” on page 53 for the division of work, including autonomous mathematical exploration, selective Lean formalization, review and drafting. Please cite the manuscript by its title and authors. No separate redistribution license is specified for this snapshot.

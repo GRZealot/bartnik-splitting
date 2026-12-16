@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the accompanying manuscript and identify the snapshot of these Lean checks."
 title: "Bartnik splitting conjecture: Lean verification of selected arguments"
 type: software
+repository-code: "https://github.com/GRZealot/bartnik-splitting"
 authors:
   - family-names: Guo
     given-names: Rong-Zhen
